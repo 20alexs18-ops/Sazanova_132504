@@ -1,0 +1,9 @@
+numpy==2.4.3
+gensim==4.4.0
+scikit-learn>=1.5
+pandas>=2.0
+nltk>=3.9
+pymorphy3>=2.0
+beautifulsoup4>=4.12
+lxml>=5.0
+# Сгенерируйте точный список у себя после установки:  py -m pip freeze > requirements.txt
